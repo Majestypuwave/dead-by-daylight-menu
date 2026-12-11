@@ -1,0 +1,17 @@
+[project]
+name = "dead-by-daylight-menu"
+version = "0.3.0"
+description = "Sample preset printer for Dead by Daylight"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+dead-by-daylight-menu = "dead_by_daylight_menu.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# jw4f-0d11
