@@ -1,0 +1,15 @@
+{
+  "build": "7dg9-2cbe90",
+  "stack": [
+    "go",
+    "csharp",
+    "bash"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 729,
+  "rev": "9epe-5184"
+}
